@@ -1,0 +1,7 @@
+{
+  "name": "UrbanStay - Transparent City Rentals",
+  "description": "A fair, transparent, and urban-focused rental platform solving modern booking pain points with AI assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
